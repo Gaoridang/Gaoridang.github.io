@@ -1,0 +1,12 @@
+{
+  "prettier.enable": false,
+  "[json]": {
+    "editor.formatOnSave": false
+  },
+  "files.associations": {
+    "**/layouts/**/*.json": "go-template"
+  },
+  "emmet.includeLanguages": {
+    "go-template": "html"
+  }
+}
